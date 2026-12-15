@@ -178,7 +178,11 @@
     <p data-reveal>Not sure which gig fits? Send a note and say what you sell. When you are ready to order, that happens on Fiverr.</p>
     <p data-reveal><a class="plain" href="https://www.fiverr.com/buildbrightlab" rel="noopener">fiverr.com/buildbrightlab</a></p>
   </div>
-  <form class="form" id="form" method="post" action="REPLACE-WITH-FORM-ENDPOINT" novalidate data-reveal>
+  <form class="form" id="form" method="post" action="https://formsubmit.co/buildbright.creative@gmail.com" novalidate data-reveal>
+    <input type="hidden" name="_subject" value="New BuildBright inquiry">
+    <input type="hidden" name="_captcha" value="true">
+    <input type="hidden" name="_next" value="https://jledbetter84-a11y.github.io/buildbright-site/thanks.html">
+    <input type="hidden" name="_template" value="table">
     <p class="field">
       <label for="f-name">Your name</label>
       <input id="f-name" name="name" type="text" autocomplete="name" required>
@@ -201,7 +205,7 @@
       <label for="f-msg">Your message</label>
       <textarea id="f-msg" name="message" rows="4" required></textarea>
     </p>
-    <p class="trap" aria-hidden="true"><label>Leave this empty <input name="_gotcha" type="text" tabindex="-1" autocomplete="off"></label></p>
+    <p class="trap" aria-hidden="true"><label>Leave this empty <input name="_honey" type="text" tabindex="-1" autocomplete="off"></label></p>
     <button class="btn btn-ink" type="submit">Send message</button>
     <p class="status" id="status" role="status" aria-live="polite"></p>
   </form>

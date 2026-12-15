@@ -67,13 +67,10 @@
     });
   }
 
-  /* contact form: posts to the endpoint in the form's action attribute */
+  /* contact form: checks the fields, then posts the form to the address in its action attribute (FormSubmit) */
   var form = document.getElementById("form"), status = document.getElementById("status");
   if (form) {
-    var PLACEHOLDER = "REPLACE-WITH-FORM-ENDPOINT";
-    var say = function (text, bad) { status.textContent = text; status.className = "status" + (bad ? " bad" : ""); };
     form.addEventListener("submit", function (ev) {
-      ev.preventDefault();
       var ok = true;
       [].forEach.call(form.querySelectorAll("[required]"), function (f) {
         var bad = !f.value.trim() || (f.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value.trim()));
@@ -81,12 +78,7 @@
         f.setAttribute("aria-invalid", bad ? "true" : "false");
         if (bad && ok) { f.focus(); ok = false; }
       });
-      if (!ok) { say("Please fill in your name, a valid email and a message.", true); return; }
-      if (form.getAttribute("action") === PLACEHOLDER) { say("This form is not connected yet. For now, send your question through Fiverr.", true); return; }
-      say("Sending…");
-      fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); say("Thanks. We got your note."); })
-        .catch(function () { say("That did not send. Try again, or message us on Fiverr.", true); });
+      if (!ok) { ev.preventDefault(); status.textContent = "Please fill in your name, a valid email and a message."; status.className = "status bad"; return; }
+      status.textContent = "Sending…"; status.className = "status";
     });
-  }
-})();
+  }})();
