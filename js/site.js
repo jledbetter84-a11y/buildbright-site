@@ -67,18 +67,4 @@
     });
   }
 
-  /* contact form: checks the fields, then posts the form to the address in its action attribute (FormSubmit) */
-  var form = document.getElementById("form"), status = document.getElementById("status");
-  if (form) {
-    form.addEventListener("submit", function (ev) {
-      var ok = true;
-      [].forEach.call(form.querySelectorAll("[required]"), function (f) {
-        var bad = !f.value.trim() || (f.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value.trim()));
-        f.parentElement.classList.toggle("bad", bad);
-        f.setAttribute("aria-invalid", bad ? "true" : "false");
-        if (bad && ok) { f.focus(); ok = false; }
-      });
-      if (!ok) { ev.preventDefault(); status.textContent = "Please fill in your name, a valid email and a message."; status.className = "status bad"; return; }
-      status.textContent = "Sending…"; status.className = "status";
-    });
-  }})();
+})();
