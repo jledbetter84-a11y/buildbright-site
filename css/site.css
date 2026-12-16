@@ -159,14 +159,11 @@ h2{font:700 var(--t-2xl)/1.02 var(--f-head);letter-spacing:-.035em}
   .hero-name{font-size:15.5vw}
   .hero-copy{max-width:none;order:2}
   .hero-name{order:1}
-  .hero-desk{order:3}
-  .hero-desk{position:relative;top:auto;right:auto;width:100%;margin:0;border-radius:1rem}
-  .hero-phone{left:auto;right:7vw;bottom:-10vw;width:24vw}
+  .hero-desk{display:none}
+  .hero-phone{display:block;order:3;position:relative;left:auto;right:auto;bottom:auto;width:min(58%,16rem);min-width:0;align-self:flex-start}
   .hero{padding-bottom:12vw}
 }
 @media (max-width:640px){
-  .hero-phone{display:none}
-  .hero-desk{width:100%;margin:0}
   .js .bar{gap:var(--sp-3);font-size:.9rem;white-space:nowrap}
   .bar-name{display:none}
   .js .bar{justify-content:space-between}
