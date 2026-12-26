@@ -3,12 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BuildBright Studio: hand-coded websites, dashboards and calculators</title>
-<meta name="description" content="BuildBright Studio hand-codes one-page websites, sales dashboards and quote calculators for small businesses. Orders go through Fiverr, starting at $80.">
+<title>BuildBright Studio: websites, dashboards and quote calculators</title>
+<meta name="description" content="BuildBright Studio builds one-page websites, sales dashboards and quote calculators for small businesses. Orders go through Fiverr, starting at $80.">
 <meta name="theme-color" content="#0d0d0b">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<!-- Site address. To move the site, find and replace https://jledbetter84-a11y.github.io/buildbright-site/ here, in robots.txt and in sitemap.xml. -->
+<link rel="canonical" href="https://jledbetter84-a11y.github.io/buildbright-site/">
+<meta property="og:url" content="https://jledbetter84-a11y.github.io/buildbright-site/">
+<meta property="og:image" content="https://jledbetter84-a11y.github.io/buildbright-site/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="We build websites, dashboards and quote calculators. BuildBright Studio, with a sample sales dashboard behind the words.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BuildBright Studio">
+<meta property="og:title" content="BuildBright Studio: websites, dashboards and quote calculators">
+<meta property="og:description" content="BuildBright Studio builds one-page websites, sales dashboards and quote calculators for small businesses. Orders go through Fiverr, starting at $80.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BuildBright Studio: websites, dashboards and quote calculators">
+<meta name="twitter:description" content="BuildBright Studio builds one-page websites, sales dashboards and quote calculators for small businesses. Orders go through Fiverr, starting at $80.">
+<meta name="twitter:image" content="https://jledbetter84-a11y.github.io/buildbright-site/img/og.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "BuildBright Studio",
+  "url": "https://jledbetter84-a11y.github.io/buildbright-site/",
+  "image": "https://jledbetter84-a11y.github.io/buildbright-site/img/og.jpg",
+  "description": "BuildBright Studio builds one-page websites, sales dashboards and quote calculators for small businesses. Orders go through Fiverr, starting at $80.",
+  "email": "buildbright.creative@gmail.com",
+  "priceRange": "From $80",
+  "sameAs": ["https://www.fiverr.com/buildbrightlab"]
+}
+</script>
 <script>document.documentElement.className="js"</script>
-<link rel="stylesheet" href="css/site.css?v=20261216">
+<link rel="stylesheet" href="css/site.css?v=20261226">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -21,16 +49,18 @@
 </nav>
 
 <header class="hero" id="top">
-  <h1 class="hero-name" aria-label="BuildBright Studio">
-    <span class="line"><span>BuildBright</span></span>
-    <span class="line"><span>Studio</span></span>
+  <h1 class="hero-name">
+    <span class="line"><span>We build websites, dashboards</span></span>
+    <span class="line"><span>and quote calculators.</span></span>
   </h1>
-  <img class="hero-desk" data-drift="-0.04" src="img/hero-desk.jpg" width="2048" height="1280" alt="The Pear Lane Nursery dashboard, a concept project: totals for open inquiries and money won, a stage bar, a table of inquiries and a yellow note reading “Call R. Alder first.”" fetchpriority="high">
-  <img class="hero-phone" data-drift="-0.09" src="img/cobb-hollow-chimney-phone.jpg" width="600" height="1298" alt="The Cobb Hollow Chimney concept page on a phone: the headline “You can’t see up your chimney. We write down what’s there,” a call button and a cutaway chimney drawing." fetchpriority="high">
+  <!-- the 1px sources stop a screen from downloading the picture it never shows -->
+  <picture><source media="(max-width:899px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img class="hero-desk" data-drift="-0.04" src="img/hero-desk.webp" width="2048" height="1280" alt="The Pear Lane Nursery dashboard, a concept project: totals for open inquiries and money won, a stage bar, a table of inquiries and a yellow note reading “Call R. Alder first.”" fetchpriority="high"></picture>
+  <picture><source media="(min-width:900px) and (max-width:1100px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img class="hero-phone" data-drift="-0.09" src="img/cobb-hollow-chimney-phone.webp" width="600" height="1212" alt="The Cobb Hollow Chimney concept page on a phone: the headline “You can’t see up your chimney. We write down what’s there,” a call button and a cutaway chimney drawing." fetchpriority="high"></picture>
   <div class="hero-copy">
-    <p>We hand-code one-page websites, sales dashboards and quote calculators for small businesses. Orders go through Fiverr, starting at&nbsp;$80.</p>
+    <p>BuildBright Studio makes them for small businesses. Orders go through Fiverr, starting at&nbsp;$80.</p>
     <a class="btn" href="https://www.fiverr.com/buildbrightlab" rel="noopener">See our gigs on Fiverr</a>
   </div>
+  <p class="pic-note">Concept projects, invented businesses</p>
 </header>
 
 <main id="main">
@@ -40,32 +70,33 @@
     <h2 id="make-h" data-reveal>What we make, and what it costs.</h2>
     <p class="make-big" aria-hidden="true" data-reveal>$80</p>
     <p class="make-small" data-reveal>Where the first two gigs start. Dashboards and calculators start at $90. Each gig lists its packages.</p>
-    <img class="peek" src="img/d-marlin.jpg" width="2048" height="1280" alt="" aria-hidden="true" loading="lazy">
+    <img class="peek" src="img/d-marlin.webp" width="2048" height="1280" alt="" aria-hidden="true" loading="lazy">
+    <p class="pic-note">Concept projects, invented businesses</p>
   </div>
   <ul class="menu">
     <li data-reveal>
-      <a href="https://www.fiverr.com/buildbrightlab/build-a-modern-one-page-website-for-your-small-business" rel="noopener" data-peek="img/d-marlin.jpg">
+      <a href="https://www.fiverr.com/buildbrightlab/build-a-modern-one-page-website-for-your-small-business" rel="noopener" data-peek="img/d-marlin.webp">
         <span class="menu-name">One-page websites</span>
         <span class="menu-price">From $80</span>
         <span class="menu-note">A single page for a small business: what you do, what it costs, how to reach you.</span>
       </a>
     </li>
     <li data-reveal>
-      <a href="https://www.fiverr.com/buildbrightlab/design-a-landing-page-for-your-home-service-company" rel="noopener" data-peek="img/d-cobb.jpg">
+      <a href="https://www.fiverr.com/buildbrightlab/design-a-landing-page-for-your-home-service-company" rel="noopener" data-peek="img/d-cobb.webp">
         <span class="menu-name">Home service pages</span>
         <span class="menu-price">From $80</span>
         <span class="menu-note">A page for a roofer, plumber or sweep, with the phone number on the first screen.</span>
       </a>
     </li>
     <li data-reveal>
-      <a href="https://www.fiverr.com/buildbrightlab/code-a-sales-dashboard-that-reads-your-spreadsheet-csv-file" rel="noopener" data-peek="img/d-pear.jpg">
+      <a href="https://www.fiverr.com/buildbrightlab/code-a-sales-dashboard-that-reads-your-spreadsheet-csv-file" rel="noopener" data-peek="img/d-pear.webp">
         <span class="menu-name">Sales dashboards</span>
         <span class="menu-price">From $90</span>
         <span class="menu-note">Drop in a spreadsheet export (a CSV file) and see your sales as a table you can filter.</span>
       </a>
     </li>
     <li data-reveal>
-      <a href="https://www.fiverr.com/buildbrightlab/code-a-quote-calculator-for-your-small-business-website" rel="noopener" data-peek="img/d-stack.jpg">
+      <a href="https://www.fiverr.com/buildbrightlab/code-a-quote-calculator-for-your-small-business-website" rel="noopener" data-peek="img/d-stack.webp">
         <span class="menu-name">Quote calculators</span>
         <span class="menu-price">From $90</span>
         <span class="menu-note">A calculator for your website that turns a customer’s choices into a price.</span>
@@ -92,8 +123,8 @@
       </div>
     </div>
     <div class="panel-art">
-      <img class="art-desk" data-scale src="img/d-marlin.jpg" width="2048" height="1280" loading="lazy" alt="Marlin Row Framing on a desktop with the oxblood mat chosen: the headline “Bring it in. We’ll try mats against it while you watch” beside a framed cross-stitch drawing, its mat redrawn in oxblood.">
-      <img class="art-phone" data-drift="-0.05" src="img/p-marlin.jpg" width="600" height="1298" loading="lazy" alt="Marlin Row Framing on a phone, partway down the page where the frame is built layer by layer.">
+      <img class="art-desk" data-scale src="img/d-marlin.webp" width="2048" height="1280" loading="lazy" alt="Marlin Row Framing on a desktop with the oxblood mat chosen: the headline “Bring it in. We’ll try mats against it while you watch” beside a framed cross-stitch drawing, its mat redrawn in oxblood.">
+      <img class="art-phone" data-drift="-0.05" src="img/p-marlin.webp" width="600" height="1298" loading="lazy" alt="Marlin Row Framing on a phone, partway down the page where the frame is built layer by layer.">
     </div>
   </article>
 
@@ -109,8 +140,8 @@
       </div>
     </div>
     <div class="panel-art">
-      <img class="art-desk" data-scale src="img/d-cobb.jpg" width="2048" height="1280" loading="lazy" alt="Cobb Hollow Chimney on a desktop: the headline “You can’t see up your chimney. We write down what’s there,” with a drawn cutaway of a brick chimney.">
-      <img class="art-phone" data-drift="-0.05" src="img/p-cobb.jpg" width="600" height="1298" loading="lazy" alt="Cobb Hollow Chimney on a phone, partway down the page at the finished inspection report.">
+      <img class="art-desk" data-scale src="img/d-cobb.webp" width="2048" height="1280" loading="lazy" alt="Cobb Hollow Chimney on a desktop: the headline “You can’t see up your chimney. We write down what’s there,” with a drawn cutaway of a brick chimney.">
+      <img class="art-phone" data-drift="-0.05" src="img/p-cobb.webp" width="600" height="1298" loading="lazy" alt="Cobb Hollow Chimney on a phone, partway down the page at the finished inspection report.">
     </div>
   </article>
 
@@ -126,8 +157,8 @@
       </div>
     </div>
     <div class="panel-art">
-      <img class="art-desk" data-scale src="img/d-pear.jpg" width="2048" height="1280" loading="lazy" alt="Pear Lane Nursery dashboard on a desktop with the Quoted stage chosen: the table now lists only quoted inquiries, beside the yellow note “Call R. Alder first.”">
-      <img class="art-phone" data-drift="-0.05" src="img/p-pear.jpg" width="600" height="1298" loading="lazy" alt="The Pear Lane Nursery dashboard on a phone, with the totals, the stage bar and the first inquiry.">
+      <img class="art-desk" data-scale src="img/d-pear.webp" width="2048" height="1280" loading="lazy" alt="Pear Lane Nursery dashboard on a desktop with the Quoted stage chosen: the table now lists only quoted inquiries, beside the yellow note “Call R. Alder first.”">
+      <img class="art-phone" data-drift="-0.05" src="img/p-pear.webp" width="600" height="1298" loading="lazy" alt="The Pear Lane Nursery dashboard on a phone, with the totals, the stage bar and the first inquiry.">
     </div>
   </article>
 
@@ -143,8 +174,8 @@
       </div>
     </div>
     <div class="panel-art">
-      <img class="art-desk" data-scale src="img/d-stack.jpg" width="2048" height="1280" loading="lazy" alt="Stackwell Firewood on a desktop with two cords of hickory chosen: two stacks of logs are drawn above a total of $605.">
-      <img class="art-phone" data-drift="-0.05" src="img/p-stack.jpg" width="600" height="1298" loading="lazy" alt="Stackwell Firewood on a phone, with the choices and the running total.">
+      <img class="art-desk" data-scale src="img/d-stack.webp" width="2048" height="1280" loading="lazy" alt="Stackwell Firewood on a desktop with two cords of hickory chosen: two stacks of logs are drawn above a total of $605.">
+      <img class="art-phone" data-drift="-0.05" src="img/p-stack.webp" width="600" height="1298" loading="lazy" alt="Stackwell Firewood on a phone, with the choices and the running total.">
     </div>
   </article>
 </section>
@@ -156,7 +187,7 @@
     <ul class="tree" id="tree">
       <li data-reveal><code>index.html</code><span>The page itself.</span></li>
       <li data-reveal><code>css</code><span>Every color, size and space, set once.</span></li>
-      <li data-reveal><code>js</code><span>The motion and the form, in plain JavaScript.</span></li>
+      <li data-reveal><code>js</code><span>The motion and interactive controls, in plain JavaScript.</span></li>
       <li data-reveal><code>img</code><span>The pictures, sized for the page.</span></li>
     </ul>
   </div>
@@ -175,11 +206,13 @@
   <h2 id="contact-h" data-reveal>Ask before you order.</h2>
   <div class="contact-lead">
     <p data-reveal>Not sure which gig fits? Send a note and say what you sell. When you are ready to order, that happens on Fiverr.</p>
+    <!-- OWNER NAME LINE: the only place the owner's name and city appear. -->
+    <p data-reveal>Built by John Ledbetter in Knoxville,&nbsp;TN.</p>
   </div>
   <div class="reach" data-reveal>
     <a class="btn btn-ink" href="mailto:buildbright.creative@gmail.com?subject=Question%20for%20BuildBright%20Studio">Email us</a>
     <a class="btn" href="https://www.fiverr.com/buildbrightlab" rel="noopener">Message us on Fiverr</a>
-    <p class="reach-note">Or write to <a class="plain" href="mailto:buildbright.creative@gmail.com?subject=Question%20for%20BuildBright%20Studio">buildbright.creative@gmail.com</a></p>
+    <p class="reach-note">Or write to <a class="plain" href="mailto:buildbright.creative@gmail.com?subject=Question%20for%20BuildBright%20Studio">buildbright.creative@gmail.com</a> <button class="copy" type="button">Copy email</button> <span class="copied" role="status"></span></p>
   </div>
 </section>
 </main>
@@ -192,6 +225,6 @@
 
 <script src="js/kernel.js"></script>
 <script src="js/figure.js"></script>
-<script src="js/site.js?v=20261216"></script>
+<script src="js/site.js?v=20261226"></script>
 </body>
 </html>

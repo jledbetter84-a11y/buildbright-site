@@ -67,4 +67,12 @@
     });
   }
 
+  /* contact: copy the address; if the browser refuses, select it so the visitor can copy it by hand */
+  var copy = document.querySelector(".copy"), mail = document.querySelector(".reach-note .plain"), said = document.querySelector(".copied");
+  if (copy) copy.addEventListener("click", function () {
+    var say = function (t) { said.textContent = t; setTimeout(function () { said.textContent = ""; }, 4000); };
+    var byHand = function () { getSelection().selectAllChildren(mail); say("Selected. Now copy it."); };
+    if (!navigator.clipboard) return byHand();
+    navigator.clipboard.writeText(mail.textContent).then(function () { say("Copied"); }, byHand);
+  });
 })();

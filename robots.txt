@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jledbetter84-a11y.github.io/buildbright-site/sitemap.xml
