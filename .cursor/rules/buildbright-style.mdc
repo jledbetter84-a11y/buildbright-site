@@ -1,0 +1,30 @@
+---
+description: BuildBright Studio permanent web design style guide for every buildbright-site run.
+alwaysApply: true
+---
+
+# BuildBright Studio Web Design Style Guide
+
+## Goal
+Build sites that feel like a $10,000 custom job. Match the editorial bar of Nike, Apple, Abercrombie, and NVIDIA, and match the craft of the `work/` samples. No two client sites look alike.
+
+## Stack
+Use plain HTML, CSS, and JavaScript only. No site builders and no backends.
+
+## Photography and centerpieces
+Photography carries the page: large, real, high-resolution images saved locally as `.webp` or `.jpg`, with rendered `naturalWidth >= 1200`. A bespoke interactive centerpiece may carry the page instead. Never draw crude flat geometric SVG cartoons.
+
+## Hard bans
+- Zero top preview banners. Preview disclaimers go quietly in the bottom footer only.
+- Zero eyebrow labels or kickers above or tucked under headings.
+- Never place a small business-name bar, wordmark, or header text above the hero H1 on landing/preview pages. The giant hero H1 is the very first text on the page, matching `work/cobb-hollow-chimney`, `work/marlin-row-framing`, and `work/stackwell-firewood`.
+- Zero em dashes (`—`, `&mdash;`) or en dashes (`–`).
+- Zero purple or rainbow gradients.
+- Zero pill-shaped buttons or pill badges. Keep `border-radius` at or below `4px`.
+- Zero rows of three icon cards.
+- Zero generic stock photos.
+- Zero internal research notes in client-facing copy.
+- Zero invented facts.
+
+## Skills
+Pair this guide with the installed `.cursor/skills/`: `buildbright-fiverr`, `ui-ux-pro-max`, `apple-design`, `awwwards`, `frontend-design`, `impeccable`, `stop-slop`, `beui`, and `web-design-guidelines`.

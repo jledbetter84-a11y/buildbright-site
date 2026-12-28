@@ -41,12 +41,8 @@ img{display:block;max-width:100%;height:auto}
 .skip{position:absolute;left:1rem;top:-4rem;background:var(--ink);color:var(--paper);padding:.55rem 1rem;z-index:50;font-weight:700;text-decoration:none}
 .skip:focus{top:1rem}
 
-.site{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem var(--gutter)}
-.wordmark{font:700 1.25rem/1 "Zilla Slab",Georgia,serif;text-decoration:none;white-space:nowrap}
-.site-call{display:inline-flex;align-items:center;min-height:var(--tap);padding:.55rem .95rem;background:var(--rust);color:#fff8f3;text-decoration:none;font-weight:700;border-radius:2px;white-space:nowrap}
-
 .open{display:grid}
-.hero{padding:1.4rem var(--gutter) 1.6rem}
+.hero{padding:2.6rem var(--gutter) 1.6rem}
 h1{font:700 clamp(2.7rem,6.4vw,5.2rem)/.96 "Zilla Slab",Georgia,serif;letter-spacing:-.025em;max-width:13ch;text-wrap:balance}
 .lede{max-width:32rem;margin-top:1rem;color:var(--mute);font-size:1.15rem}
 .actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.15rem}
@@ -85,7 +81,7 @@ footer p+p{margin-top:.45rem}
 .dock{display:none}
 
 @media(min-width:900px){
-  .hero{padding-top:1.6rem;padding-bottom:1.8rem}
+  .hero{padding-top:3.2rem;padding-bottom:1.8rem}
   .craft{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:3.5rem}
   .pair{grid-template-columns:1.15fr .85fr;align-items:end}
   .pair .sand{aspect-ratio:4/5}
@@ -93,9 +89,7 @@ footer p+p{margin-top:.45rem}
 }
 @media(max-width:899px){
   body{padding-bottom:6.4rem}
-  .site{gap:.55rem;padding-left:1rem;padding-right:1rem}
-  .wordmark{font-size:.98rem}
-  .site-call{padding:.4rem .55rem;font-size:.8rem}
+  .hero{padding-top:2.2rem}
   .full img{height:min(46vh,22rem);object-position:50% 38%}
   .dock{display:flex;gap:.55rem;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:.65rem .75rem calc(.65rem + env(safe-area-inset-bottom));background:#efeae0}
   .dock .btn{flex:1}
@@ -110,11 +104,6 @@ footer p+p{margin-top:.45rem}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="open" id="top">
-<header class="site">
-  <a class="wordmark" href="#top">Singletary's Handyman</a>
-  <a class="site-call" href="tel:+18652509272">Call (865) 250-9272</a>
-</header>
-
 <section class="hero">
   <h1>Repairs and projects done right in Knoxville.</h1>
   <p class="lede">Singletary's Handyman Services works in Knoxville, TN 37912. Call (865) 250-9272 and describe the job.</p>
