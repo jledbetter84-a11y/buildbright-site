@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex">
 <title>True Grit Lawn Care Co, Maryville TN</title>
 <meta name="description" content="True Grit Lawn Care Co mows, edges, and cleans up yards in Maryville and Blount County. Call (865) 606-9582.">
-<meta name="theme-color" content="#1c2118">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%231c2118'/><path d='M2 11h12v3H2z' fill='%23d6b23a'/><path d='M3 10l5-7 5 7' fill='none' stroke='%23efe6c9' stroke-width='1.5'/></svg>">
+<meta name="theme-color" content="#1a1d16">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%231a1d16'/><path d='M2 11h12v3H2z' fill='%23d6b23a'/></svg>">
 <link rel="preload" href="fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/libre-franklin-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -17,139 +17,215 @@
 @font-face{font-family:"Libre Franklin";font-style:normal;font-weight:400 600;font-display:swap;src:url("fonts/libre-franklin-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 
 :root{
-  --night:#1c2118;
-  --dust:#2a3124;
+  --night:#1a1d16;
   --mill:#efe6c9;
   --blade:#d6b23a;
   --olive:#8b9a4a;
   --ink:#161910;
   --tap:2.75rem;
-  --gutter:clamp(1.1rem,4.5vw,3.6rem);
+  --gutter:clamp(1rem,4vw,3.2rem);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;color-scheme:dark;scroll-padding-bottom:6.5rem}
 body{margin:0;background:var(--night);color:var(--mill);font:400 1.125rem/1.55 "Libre Franklin","Segoe UI",sans-serif;touch-action:manipulation}
-h1,h2,h3,p,ul{margin:0}
+h1,h2,h3,p,ul,figure{margin:0}
 ul{padding:0;list-style:none}
 a{color:inherit}
+svg{display:block;max-width:100%}
 :focus-visible{outline:3px solid var(--blade);outline-offset:3px}
 ::selection{background:var(--blade);color:var(--ink)}
-
-.skip{position:absolute;left:1rem;top:-4rem;background:var(--blade);color:var(--ink);padding:.5rem 1rem;z-index:40;font-weight:600;text-decoration:none}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--blade);color:var(--ink);padding:.55rem 1rem;z-index:50;font-weight:600;text-decoration:none}
 .skip:focus{top:1rem}
+.ribbon{background:#10130d;color:#cfc6a8;font-size:.9rem;padding:.55rem var(--gutter);text-align:center}
+.site{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem var(--gutter);border-bottom:1px solid #efe6c922}
+.wordmark{font:600 1.35rem/1 Oswald,sans-serif;text-decoration:none}
+.site-call{display:inline-flex;align-items:center;min-height:var(--tap);padding:.55rem .9rem;background:var(--blade);color:var(--ink);text-decoration:none;font-weight:600;border-radius:2px}
 
-.ribbon{background:#12150f;color:#cfc6a8;font-size:.9rem;padding:.55rem var(--gutter);text-align:center}
-.ribbon a{color:var(--blade);text-underline-offset:.2em}
-
-.hero{
-  padding:1.6rem var(--gutter) 2.2rem;
-  display:grid;
-  align-content:end;
-  gap:1.1rem;
-  background:var(--night);
-  border-bottom:10px solid var(--blade);
-}
-.who{font:500 1.05rem/1.2 "Libre Franklin",sans-serif;color:var(--olive)}
-h1{font:600 clamp(3.1rem,12vw,7.4rem)/.86 Oswald,Impact,sans-serif;letter-spacing:.01em;text-transform:none;max-width:9ch;text-wrap:balance}
-.tag{font:500 clamp(1.35rem,3vw,1.9rem)/1.15 Oswald,sans-serif;color:var(--blade)}
-.lede{max-width:32rem;color:#ddd4b6}
-.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.5rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:.9rem 1.3rem;text-decoration:none;font-weight:600;cursor:pointer}
-.btn-call{background:var(--blade);color:var(--ink);font-size:1.2rem}
+.hero{display:grid;border-bottom:8px solid var(--blade)}
+.hero-copy{padding:1.6rem var(--gutter) 1.8rem;display:grid;align-content:center;gap:.9rem}
+h1{font:600 clamp(3rem,10vw,6.4rem)/.86 Oswald,sans-serif;max-width:8ch;text-wrap:balance}
+.tag{font:500 clamp(1.3rem,2.6vw,1.8rem)/1.15 Oswald,sans-serif;color:var(--blade)}
+.lede{max-width:30rem;color:#ddd4b6}
+.actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:.85rem 1.15rem;text-decoration:none;font-weight:600;border:0;border-radius:2px;cursor:pointer;font:inherit}
+.btn-call{background:var(--blade);color:var(--ink);font-size:1.15rem}
 .btn-call:hover{background:#e4c45a}
-.btn-line{box-shadow:inset 0 0 0 2px #efe6c966;color:var(--mill)}
+.btn-line{background:transparent;color:var(--mill);box-shadow:inset 0 0 0 2px #efe6c9}
 .btn-line:hover{background:#efe6c914}
-.phone-lg{font-variant-numeric:tabular-nums}
+.deck{background:#14170f;padding:1rem var(--gutter) 1.3rem}
+.deck svg{width:100%;height:auto;max-height:22rem}
 
-.sheet{background:var(--mill);color:var(--ink);padding:3rem var(--gutter)}
-h2{font:600 clamp(2rem,4vw,3rem)/.95 Oswald,sans-serif;margin-bottom:1.1rem;text-wrap:balance}
-.jobs{display:grid;gap:0;border-top:3px solid var(--ink)}
-.jobs li{padding:1.25rem 0;border-bottom:1px solid #16191033;display:grid;gap:.35rem}
-.jobs strong{font:600 1.55rem/1.1 Oswald,sans-serif}
-.jobs span{max-width:38rem}
+.band{padding:3rem var(--gutter)}
+h2{font:600 clamp(2rem,4vw,3.1rem)/.95 Oswald,sans-serif;margin-bottom:1.1rem;text-wrap:balance}
+.sheet{background:var(--mill);color:var(--ink)}
+.jobs{display:grid;gap:1rem}
+.job{display:grid;gap:.8rem;background:#f7f0d8;padding:1.1rem;border-radius:2px;box-shadow:0 14px 28px -22px #000}
+.job svg{width:100%;height:9.5rem;background:#e4d7b0}
+.job strong{font:600 1.7rem/1 Oswald,sans-serif}
+.job:hover{transform:translateY(-3px)}
+.job{transition:transform .25s cubic-bezier(.16,1,.3,1)}
 
-.area{padding:3rem var(--gutter);display:grid;gap:1rem;background:var(--dust)}
-.area p{max-width:36rem}
+.area{display:grid;gap:1.2rem;background:#22271c;padding:3rem var(--gutter)}
+.county{background:#2b3124;padding:1rem;border-radius:2px}
 
-.reach{padding:3rem var(--gutter) 6.4rem;display:grid;gap:1.1rem}
-.reach a{font-weight:600;text-underline-offset:.2em}
-.pair{display:flex;flex-wrap:wrap;gap:.75rem}
+.owner{background:var(--mill);color:var(--ink);padding:1.3rem;border-radius:2px}
+.owner strong{display:block;font:600 1.6rem/1.1 Oswald,sans-serif;margin-bottom:.45rem}
 
-footer{padding:1.4rem var(--gutter) 2rem;border-top:1px solid #efe6c933;font-size:.95rem;color:#cfc6a8}
-footer p+p{margin-top:.55rem}
-footer a{color:var(--blade)}
+.steps{display:grid;gap:.8rem}
+.step{padding:1.1rem 0;border-top:3px solid var(--blade)}
+.step b{display:block;font:600 1.4rem/1.1 Oswald,sans-serif;margin-bottom:.35rem}
 
+.builder{display:grid;gap:1rem;background:#22271c;padding:1.2rem;border-radius:2px}
+.picks label{display:flex;gap:.7rem;align-items:center;min-height:var(--tap);cursor:pointer}
+.picks input{width:1.15rem;height:1.15rem;accent-color:var(--blade)}
+textarea{width:100%;min-height:6.5rem;padding:.8rem;border:2px solid #efe6c955;border-radius:2px;font:inherit;background:#14170f;color:var(--mill);resize:vertical}
+.ticket{background:#10130d;padding:1rem;white-space:pre-wrap;border-radius:2px}
+
+.reach a{font-weight:600;text-underline-offset:.2em;color:var(--blade)}
+.reach a.btn-call{color:var(--ink)}
+.reach a.btn-line{color:var(--mill)}
+footer{padding:1.4rem var(--gutter) 2rem;font-size:.95rem;color:#cfc6a8}
+footer p+p{margin-top:.5rem}
 .dock{display:none}
-.dock[hidden]{display:none!important}
-.dock .btn-call{background:var(--blade);color:var(--ink)}
-.dock .btn-line{color:var(--mill);box-shadow:inset 0 0 0 2px #efe6c9;background:transparent}
 
-@media(min-width:820px){
-  .hero{min-height:min(78vh,40rem);grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:end;column-gap:3rem}
-  .hero .who,.hero h1,.hero .tag{grid-column:1}
-  .hero .lede,.hero .actions{grid-column:2}
-  .sheet{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:3rem;align-items:start}
-  .area{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
-  .reach{grid-template-columns:1fr 1fr;align-items:end;padding-bottom:3.2rem}
+@media(min-width:880px){
+  .hero{grid-template-columns:minmax(0,6fr) minmax(0,6fr);min-height:min(78vh,42rem)}
+  .hero-copy{padding:2.4rem 1.5rem 2.6rem var(--gutter)}
+  .deck{display:flex;align-items:center;padding:1.5rem var(--gutter) 1.5rem 0}
+  .jobs{grid-template-columns:1.3fr 1fr 1fr}
+  .job:first-child{grid-row:span 1}
+  .job:first-child svg{height:12rem}
+  .area{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}
+  .steps{grid-template-columns:1fr 1fr 1fr;gap:1.4rem}
+  .reach{display:grid;grid-template-columns:1fr 1fr;align-items:end}
 }
-
-@media(max-width:819px){
-  body{padding-bottom:7.2rem}
-  .hero{padding-bottom:1.5rem}
-  .dock{
-    display:flex;gap:.6rem;position:fixed;left:0;right:0;bottom:0;z-index:30;
-    padding:.7rem .8rem calc(.7rem + env(safe-area-inset-bottom));
-    background:#12150f;border-top:4px solid var(--blade);
-  }
+@media(max-width:879px){
+  body{padding-bottom:6.6rem}
+  .deck{padding-bottom:5.6rem}
+  .deck svg{max-height:14.5rem}
+  .site-call{display:none}
+  .dock{display:flex;gap:.55rem;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:.65rem .75rem calc(.65rem + env(safe-area-inset-bottom));background:#10130d;border-top:4px solid var(--blade)}
   .dock .btn{flex:1}
-  .dock .btn-line{color:var(--mill);box-shadow:inset 0 0 0 2px #efe6c966}
 }
-
 @media(prefers-reduced-motion:no-preference){
-  h1{animation:cut .9s cubic-bezier(.16,1,.3,1) both}
+  h1{animation:cut .8s cubic-bezier(.16,1,.3,1) both}
   @keyframes cut{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.job{transition:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <p class="ribbon">Free preview concept by BuildBright Studio for True Grit Lawn Care. This page is not their official site.</p>
-
-<header class="hero">
-  <p class="who">True Grit Lawn Care Co, Maryville, TN</p>
-  <h1>Hard work. Real results.</h1>
-  <p class="tag">Lawn care for Blount County.</p>
-  <p class="lede">They mow, edge, trim, and handle seasonal cleanups. Call the number to ask about a yard.</p>
-  <div class="actions">
-    <a class="btn btn-call phone-lg" href="tel:+18656069582">Call (865) 606-9582</a>
-    <a class="btn btn-line" href="mailto:truegritlawn@gmail.com?subject=Lawn%20care%20quote">Email for a quote</a>
-  </div>
+<header class="site">
+  <a class="wordmark" href="#top">True Grit Lawn Care</a>
+  <a class="site-call" href="tel:+18656069582">Call (865) 606-9582</a>
 </header>
 
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <h1>Hard work. Real results.</h1>
+    <p class="tag">Lawn care for Blount County.</p>
+    <p class="lede">True Grit Lawn Care Co works from Maryville. They mow, edge, trim, and handle seasonal cleanups.</p>
+    <div class="actions">
+      <a class="btn btn-call" href="tel:+18656069582">Call (865) 606-9582</a>
+      <a class="btn btn-line" href="#estimate">Build a quote email</a>
+    </div>
+  </div>
+  <figure class="deck">
+    <svg viewBox="0 0 620 440" role="img" aria-label="Drawn mower deck cutting a striped Maryville lawn beside a work ticket">
+      <rect width="620" height="440" fill="#23281c"/>
+      <path d="M0 250h620v190H0z" fill="#3d4a28"/>
+      <path d="M0 250h78v190H0zm156 0h78v190h-78zm156 0h78v190h-78zm156 0h78v190h-78z" fill="#465632"/>
+      <path d="M70 300h300v78H70z" fill="#2a2418"/>
+      <rect x="92" y="214" width="250" height="96" rx="4" fill="#3a3324"/>
+      <rect x="118" y="188" width="86" height="36" fill="#d6b23a"/>
+      <circle cx="128" cy="318" r="28" fill="#1a1d16" stroke="#d6b23a" stroke-width="6"/>
+      <circle cx="318" cy="318" r="28" fill="#1a1d16" stroke="#d6b23a" stroke-width="6"/>
+      <path d="M360 250h40v18h70" fill="none" stroke="#cfc6a8" stroke-width="8"/>
+      <rect x="400" y="78" width="168" height="210" fill="#efe6c9"/>
+      <path d="M418 112h132M418 140h108M418 168h120M418 196h90" stroke="#1a1d16" stroke-width="6"/>
+      <text x="418" y="100" fill="#1a1d16" font-family="Oswald,sans-serif" font-size="20">Work ticket</text>
+      <text x="418" y="250" fill="#1a1d16" font-family="Libre Franklin,sans-serif" font-size="14">Maryville</text>
+    </svg>
+  </figure>
+</section>
+
 <main id="main">
-  <section class="sheet" aria-labelledby="work-h">
-    <h2 id="work-h">The work</h2>
-    <ul class="jobs">
-      <li><strong>Precision mowing</strong></li>
-      <li><strong>Edging and trimming</strong></li>
-      <li><strong>Seasonal cleanups</strong></li>
-    </ul>
+  <section class="band sheet" aria-labelledby="work">
+    <h2 id="work">The work</h2>
+    <div class="jobs">
+      <article class="job">
+        <svg viewBox="0 0 320 140" aria-hidden="true"><rect width="320" height="140" fill="#d7c89a"/><path d="M0 90h320v50H0z" fill="#8b9a4a"/><path d="M0 90h40v50H0zm80 0h40v50H80zm80 0h40v50h-40zm80 0h40v50h-40z" fill="#7a8a3e"/></svg>
+        <strong>Precision mowing</strong>
+      </article>
+      <article class="job">
+        <svg viewBox="0 0 320 140" aria-hidden="true"><rect width="320" height="140" fill="#d7c89a"/><path d="M40 100h240" stroke="#1a1d16" stroke-width="8"/><path d="M70 100V48h18v52m144 0V52h18v48" fill="none" stroke="#3d4a28" stroke-width="8"/></svg>
+        <strong>Edging and trimming</strong>
+      </article>
+      <article class="job">
+        <svg viewBox="0 0 320 140" aria-hidden="true"><rect width="320" height="140" fill="#d7c89a"/><path d="M50 100l40-50 30 28 40-46 50 68z" fill="#6a5430"/></svg>
+        <strong>Seasonal cleanups</strong>
+      </article>
+    </div>
   </section>
 
   <section class="area" aria-labelledby="area-h">
-    <h2 id="area-h">Maryville and nearby</h2>
-    <p>True Grit Lawn Care Co works from Maryville and serves Blount County and surrounding areas.</p>
+    <div>
+      <h2 id="area-h">Maryville and nearby</h2>
+      <p>True Grit Lawn Care Co works from Maryville and serves Blount County and surrounding areas.</p>
+    </div>
+    <div class="county">
+      <svg viewBox="0 0 420 190" role="img" aria-label="Simple card marking Maryville and Blount County">
+        <rect width="420" height="190" fill="#1a1d16"/>
+        <path d="M70 40h180l70 50-20 70H90L50 110z" fill="#2f3726" stroke="#d6b23a" stroke-width="3"/>
+        <circle cx="168" cy="104" r="8" fill="#d6b23a"/>
+        <text x="184" y="110" fill="#efe6c9" font-size="16">Maryville</text>
+        <text x="96" y="168" fill="#d6b23a" font-size="14">Blount County</text>
+      </svg>
+    </div>
   </section>
 
-  <section class="reach" aria-labelledby="call-h">
+  <section class="band" aria-labelledby="reach-h">
+    <h2 id="reach-h">Call True Grit</h2>
+    <div class="owner">
+      <strong>Phone and email are the way in</strong>
+      <p>Call (865) 606-9582 or write to truegritlawn@gmail.com.</p>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="how">
+    <h2 id="how">How to ask about a yard</h2>
+    <div class="steps">
+      <article class="step"><b>Call the number</b><p>(865) 606-9582 is the public phone for True Grit Lawn Care Co.</p></article>
+      <article class="step"><b>Name the work</b><p>Precision mowing, edging and trimming, or a seasonal cleanup.</p></article>
+      <article class="step"><b>Or send the email</b><p>Use the quote builder below if you want the note written before you call.</p></article>
+    </div>
+  </section>
+
+  <section class="band" id="estimate" aria-labelledby="build">
+    <h2 id="build">Build a quote email</h2>
+    <p class="lede" style="margin-bottom:1rem">Tap the jobs you want and add a yard note. The draft has no prices.</p>
+    <form class="builder" id="est">
+      <div class="picks" id="picks"></div>
+      <label for="note">Yard notes</label>
+      <textarea id="note" name="note" placeholder="Street name, gate, or which part of the yard…"></textarea>
+      <p class="ticket" id="out" aria-live="polite">Pick at least one service to draft the email.</p>
+      <div class="actions">
+        <a class="btn btn-call" id="mail" href="mailto:truegritlawn@gmail.com?subject=Lawn%20care%20quote">Email this request</a>
+        <button class="btn btn-line" type="button" id="copy">Copy the note</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="band reach" aria-labelledby="call">
     <div>
-      <h2 id="call-h">Call True Grit</h2>
-      <p>Phone: <a class="phone-lg" href="tel:+18656069582">(865) 606-9582</a></p>
+      <h2 id="call">Phone and email</h2>
+      <p>Phone: <a href="tel:+18656069582">(865) 606-9582</a></p>
       <p>Email: <a href="mailto:truegritlawn@gmail.com">truegritlawn@gmail.com</a></p>
     </div>
-    <div class="pair">
-      <a class="btn btn-call phone-lg" href="tel:+18656069582">Call (865) 606-9582</a>
+    <div class="actions">
+      <a class="btn btn-call" href="tel:+18656069582">Call (865) 606-9582</a>
       <a class="btn btn-line" href="mailto:truegritlawn@gmail.com?subject=Lawn%20care%20quote">Email for a quote</a>
     </div>
   </section>
@@ -160,17 +236,26 @@ footer a{color:var(--blade)}
   <p><a href="https://nextdoor.com/pages/true-grit-lawn-care-maryville-tn/">Nextdoor</a>, <a href="https://www.facebook.com/p/True-Grit-Lawn-Care-61575315433948/">Facebook</a></p>
 </footer>
 
-<div class="dock" hidden>
-  <a class="btn btn-call phone-lg" href="tel:+18656069582">Call now</a>
-  <a class="btn btn-line" href="mailto:truegritlawn@gmail.com?subject=Lawn%20care%20quote">Email a quote</a>
+<div class="dock">
+  <a class="btn btn-call" href="tel:+18656069582">Call now</a>
+  <a class="btn btn-line" href="#estimate">Quote email</a>
 </div>
 <script>
-(() => {
-  const dock = document.querySelector(".dock");
-  const cta = document.querySelector(".hero .btn-call");
-  if (!dock || !cta || !("IntersectionObserver" in window)) { dock.hidden = false; return; }
-  new IntersectionObserver(([entry]) => { dock.hidden = entry.isIntersecting; }, {threshold: 0.35}).observe(cta);
-})();
+const SERVICES=["Precision mowing","Edging and trimming","Seasonal cleanups"];
+const picks=document.getElementById("picks"),note=document.getElementById("note"),out=document.getElementById("out"),mail=document.getElementById("mail");
+SERVICES.forEach((name,i)=>{picks.insertAdjacentHTML("beforeend",`<label><input type="checkbox" value="${name}" id="s${i}"> ${name}</label>`)});
+function draft(){
+  const chosen=[...picks.querySelectorAll("input:checked")].map(i=>i.value);
+  const extra=note.value.trim();
+  if(!chosen.length){out.textContent="Pick at least one service to draft the email.";mail.href="mailto:truegritlawn@gmail.com?subject=Lawn%20care%20quote";return}
+  const lines=["Hi, I would like a quote from True Grit Lawn Care.","Jobs: "+chosen.join(", ")+"."];
+  if(extra) lines.push("Notes: "+extra);
+  out.textContent=lines.join("\n");
+  mail.href="mailto:truegritlawn@gmail.com?subject="+encodeURIComponent("Lawn care quote")+"&body="+encodeURIComponent(lines.join("\n"));
+}
+picks.addEventListener("change",draft);note.addEventListener("input",draft);
+document.getElementById("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(out.textContent)}catch(e){}});
+document.getElementById("est").addEventListener("submit",e=>e.preventDefault());
 </script>
 </body>
 </html>

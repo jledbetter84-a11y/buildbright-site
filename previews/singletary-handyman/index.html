@@ -7,7 +7,7 @@
 <title>Singletary’s Handyman Services, Knoxville TN</title>
 <meta name="description" content="Singletary’s Handyman Services in Knoxville. Call (865) 250-9272 for repairs and projects.">
 <meta name="theme-color" content="#243e46">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23243e46'/><rect x='3' y='3' width='10' height='10' fill='%23f0e2c4'/><path d='M5 8h6' stroke='%23a33b24' stroke-width='1.6'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23243e46'/><rect x='3' y='3' width='10' height='10' fill='%23f0e2c4'/></svg>">
 <link rel="preload" href="fonts/zilla-slab-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -26,101 +26,85 @@
   --ticket:#f0e2c4;
   --ink:#241c14;
   --rule:#a33b24;
-  --steel:#c5d0d3;
+  --steel:#d5e0e2;
   --tap:2.75rem;
-  --gutter:clamp(1.1rem,4.5vw,3.4rem);
+  --gutter:clamp(1rem,4vw,3.2rem);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-bottom:6.5rem}
-body{
-  margin:0;color:var(--steel);
-  font:400 1.125rem/1.55 "Atkinson Hyperlegible","Segoe UI",sans-serif;
-  touch-action:manipulation;
-  background-color:var(--wall);
-  background-image:radial-gradient(#1b3036 1.15px,transparent 1.25px);
-  background-size:18px 18px;
-}
-h1,h2,h3,p,ul{margin:0}
+body{margin:0;color:var(--steel);font:400 1.125rem/1.55 "Atkinson Hyperlegible","Segoe UI",sans-serif;touch-action:manipulation;overflow-wrap:anywhere;background-color:var(--wall);background-image:radial-gradient(#1b3036 1.15px,transparent 1.25px);background-size:18px 18px}
+h1,h2,h3,p,ul,figure{margin:0}
 ul{padding:0;list-style:none}
 a{color:inherit;overflow-wrap:anywhere}
+svg{display:block;max-width:100%}
 :focus-visible{outline:3px solid var(--ticket);outline-offset:3px}
 ::selection{background:var(--ticket);color:var(--ink)}
-
-.skip{position:absolute;left:1rem;top:-4rem;background:var(--ticket);color:var(--ink);padding:.5rem 1rem;z-index:40;font-weight:700;text-decoration:none}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--ticket);color:var(--ink);padding:.55rem 1rem;z-index:50;font-weight:700;text-decoration:none}
 .skip:focus{top:1rem}
-
 .ribbon{background:var(--wall-2);color:#d5e0e2;font-size:.9rem;padding:.55rem var(--gutter);text-align:center}
-.ribbon a{color:var(--ticket);text-underline-offset:.2em}
+.site{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem var(--gutter);background:var(--wall-2)}
+.wordmark{font:700 1.3rem/1 "Zilla Slab",Georgia,serif;text-decoration:none;color:var(--ticket)}
+.site-call{display:inline-flex;align-items:center;min-height:var(--tap);padding:.55rem .9rem;background:var(--rule);color:#fff7ef;text-decoration:none;font-weight:700;border-radius:2px}
 
-.stage{padding:1.4rem var(--gutter) 2.4rem;display:grid;gap:1.4rem}
-.ticket{
-  background:var(--ticket);color:var(--ink);
-  padding:1.4rem 1.25rem 1.5rem;
-  box-shadow:0 22px 40px -24px #000c;
-  border-top:10px solid var(--rule);
-  max-width:40rem;
-}
-.ticket .who{font-weight:700;color:#5a4634}
-h1{font:700 clamp(2.3rem,7vw,3.8rem)/.98 "Zilla Slab",Georgia,serif;margin:.45rem 0 .8rem;text-wrap:balance}
+.hero{display:grid;gap:1.2rem;padding:1.3rem var(--gutter) 2rem}
+.ticket{background:var(--ticket);color:var(--ink);padding:1.3rem 1.2rem 1.4rem;border-top:10px solid var(--rule);box-shadow:0 22px 40px -24px #000c;border-radius:2px}
+h1{font:700 clamp(2.3rem,6.4vw,3.8rem)/.98 "Zilla Slab",Georgia,serif;margin:0 0 .8rem;text-wrap:balance}
 .lede{max-width:32rem}
-.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.15rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:.85rem 1.2rem;text-decoration:none;font-weight:700;cursor:pointer}
-.btn-call{background:var(--rule);color:#fff7ef;font-size:1.15rem}
+.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.1rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:.8rem 1.15rem;text-decoration:none;font-weight:700;border:0;border-radius:2px;cursor:pointer;font:inherit}
+.btn-call{background:var(--rule);color:#fff7ef;font-size:1.12rem}
 .btn-call:hover{background:#862f1c}
-.btn-line{box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink)}
+.btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
 .btn-line:hover{background:#241c1410}
-.phone-lg{font-variant-numeric:tabular-nums}
+.board{background:#1b3036;padding:1rem;border-radius:2px}
+.board svg{width:100%;height:auto}
 
-.side{max-width:28rem}
-.side h2{font:700 1.7rem/1.1 "Zilla Slab",Georgia,serif;color:var(--ticket);margin-bottom:.6rem}
-.side p+p{margin-top:.7rem}
-
-.block{padding:0 var(--gutter) 2.6rem}
-.panel{background:#1b3036cc;padding:1.5rem 1.25rem;max-width:52rem;min-width:0}
+.band{padding:0 var(--gutter) 2.4rem;min-width:0}
+.steps,.step{min-width:0}
+.panel{background:#1b3036;padding:1.3rem 1.15rem;border-radius:2px}
 h2{font:700 clamp(1.7rem,3vw,2.3rem)/1.1 "Zilla Slab",Georgia,serif;color:var(--ticket);margin-bottom:.8rem;text-wrap:balance}
-.hold{
-  margin-top:1rem;padding:1rem 1.05rem;
-  background:var(--ticket);color:var(--ink);
-  border:2px dashed #241c1466;
-}
+.known{display:grid;gap:.7rem;margin:1rem 0}
+.known li{padding:.85rem 0;border-bottom:1px solid #c5d0d333}
+.hold{margin-top:1rem;padding:1rem;background:var(--ticket);color:var(--ink);border:2px dashed #241c1466;border-radius:2px}
 .hold strong{display:block;font:700 1.2rem/1.2 "Zilla Slab",Georgia,serif;margin-bottom:.35rem}
-.known{margin-top:1rem;display:grid;gap:.55rem}
-.known li{padding:.7rem 0;border-bottom:1px solid #c5d0d333}
 
-.reach{padding:0 var(--gutter) 6.4rem}
-.reach .panel{display:grid;gap:1rem}
-.reach a{font-weight:700;text-underline-offset:.2em;color:var(--ticket)}
+.area-card{display:grid;gap:1rem}
+.zip{background:var(--ticket);color:var(--ink);padding:1.1rem;border-radius:2px}
+.zip strong{display:block;font:700 2rem/1 "Zilla Slab",Georgia,serif}
 
-footer{padding:1.3rem var(--gutter) 2rem;font-size:.95rem;color:#c5d0d3}
-footer p+p{margin-top:.55rem}
-footer a{color:var(--ticket)}
+.steps{display:grid;gap:.8rem}
+.step{background:#1b3036;padding:1.1rem;border-radius:2px}
+.step b{display:block;font:700 1.25rem/1.15 "Zilla Slab",Georgia,serif;color:var(--ticket);margin-bottom:.35rem}
 
+.builder{display:grid;gap:.9rem}
+textarea,input[type=text]{width:100%;padding:.8rem;border:2px solid #f0e2c466;border-radius:2px;font:inherit;background:#13262b;color:var(--ticket)}
+textarea{min-height:7rem;resize:vertical}
+.note{background:var(--ticket);color:var(--ink);padding:1rem;white-space:pre-wrap;border-radius:2px}
+.builder .btn-line{color:var(--ticket);box-shadow:inset 0 0 0 2px #f0e2c4}
+
+.reach a{font-weight:700;color:var(--ticket);text-underline-offset:.2em}
+footer{padding:1.3rem var(--gutter) 2rem;font-size:.95rem}
+footer p+p{margin-top:.5rem}
 .dock{display:none}
-.dock[hidden]{display:none!important}
-.dock .btn-call{background:var(--rule);color:#fff7ef}
-.dock .btn-line{color:var(--ticket);box-shadow:inset 0 0 0 2px #f0e2c4;background:transparent}
 
-@media(min-width:860px){
-  .stage{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:end;padding-top:2.6rem;padding-bottom:3rem;min-height:min(72vh,38rem)}
-  .ticket{padding:2rem 1.8rem 1.9rem}
-  .reach{padding-bottom:3rem}
+@media(min-width:880px){
+  .hero{grid-template-columns:minmax(0,6.2fr) minmax(0,5.8fr);align-items:center;min-height:min(74vh,40rem);padding-top:2rem}
+  .ticket{padding:1.8rem 1.6rem}
+  .area-card{grid-template-columns:1.1fr .9fr;align-items:center}
+  .steps{grid-template-columns:1fr 1fr 1fr}
 }
-
-@media(max-width:859px){
-  body{padding-bottom:7.2rem}
-  .block,.reach{scroll-margin-bottom:7.2rem}
-  .dock{
-    display:flex;gap:.6rem;position:fixed;left:0;right:0;bottom:0;z-index:30;
-    padding:.7rem .8rem calc(.7rem + env(safe-area-inset-bottom));
-    background:var(--wall-2);
-  }
+@media(max-width:879px){
+  body{padding-bottom:6.6rem}
+  .hero{padding-bottom:5.6rem}
+  .board svg{max-height:13.5rem}
+  .site-call{display:none}
+  .dock{display:flex;gap:.55rem;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:.65rem .75rem calc(.65rem + env(safe-area-inset-bottom));background:var(--wall-2)}
   .dock .btn{flex:1}
-  .dock .btn-line{color:var(--ticket);box-shadow:inset 0 0 0 2px #f0e2c488;background:transparent}
+  .dock .btn-line{color:var(--ticket);box-shadow:inset 0 0 0 2px #f0e2c4}
 }
-
 @media(prefers-reduced-motion:no-preference){
-  .ticket{animation:set .7s cubic-bezier(.2,.7,.1,1) both}
-  @keyframes set{from{transform:translateY(1.2rem) rotate(-.6deg);opacity:0}to{transform:none;opacity:1}}
+  .ticket{animation:set .65s cubic-bezier(.16,1,.3,1) both}
+  @keyframes set{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -128,28 +112,48 @@ footer a{color:var(--ticket)}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <p class="ribbon">Free preview concept by BuildBright Studio for Singletary’s Handyman Services. This page is not their official site.</p>
-
-<header class="stage">
-  <div class="ticket">
-    <p class="who">Singletary’s Handyman Services, Knoxville, TN 37912</p>
-    <h1>Call for repairs and projects.</h1>
-    <p class="lede">Handyman services in Knoxville. Tap the number to call.</p>
-    <div class="actions">
-      <a class="btn btn-call phone-lg" href="tel:+18652509272">Call (865) 250-9272</a>
-      <a class="btn btn-line" href="#quote">Ask about a job</a>
-    </div>
-  </div>
-  <div class="side">
-    <h2>Reach them by phone</h2>
-    <p>Call (865) 250-9272, or open their Facebook page.</p>
-    <p>A full service list will go up after the owner confirms the jobs they take.</p>
-  </div>
+<header class="site">
+  <a class="wordmark" href="#top">Singletary’s Handyman</a>
+  <a class="site-call" href="tel:+18652509272">Call (865) 250-9272</a>
 </header>
 
+<section class="hero" id="top">
+  <div class="ticket">
+    <h1>Call for repairs and projects.</h1>
+    <p class="lede">Singletary’s Handyman Services works in Knoxville, TN 37912. Tap the number to call.</p>
+    <div class="actions">
+      <a class="btn btn-call" href="tel:+18652509272">Call (865) 250-9272</a>
+      <a class="btn btn-line" href="#note">Write a job note</a>
+    </div>
+  </div>
+  <figure class="board">
+    <svg viewBox="0 0 520 400" role="img" aria-label="Drawn shop pegboard with a hammer, level, and a blank job ticket">
+      <rect width="520" height="400" fill="#2c4a52"/>
+      <g fill="#1b3036">
+        <circle cx="40" cy="40" r="5"/><circle cx="90" cy="40" r="5"/><circle cx="140" cy="40" r="5"/><circle cx="190" cy="40" r="5"/><circle cx="240" cy="40" r="5"/><circle cx="290" cy="40" r="5"/><circle cx="340" cy="40" r="5"/><circle cx="390" cy="40" r="5"/><circle cx="440" cy="40" r="5"/><circle cx="490" cy="40" r="5"/>
+        <circle cx="40" cy="90" r="5"/><circle cx="90" cy="90" r="5"/><circle cx="140" cy="90" r="5"/><circle cx="190" cy="90" r="5"/><circle cx="240" cy="90" r="5"/><circle cx="290" cy="90" r="5"/><circle cx="340" cy="90" r="5"/><circle cx="390" cy="90" r="5"/><circle cx="440" cy="90" r="5"/><circle cx="490" cy="90" r="5"/>
+        <circle cx="40" cy="140" r="5"/><circle cx="90" cy="140" r="5"/><circle cx="140" cy="140" r="5"/><circle cx="190" cy="140" r="5"/><circle cx="240" cy="140" r="5"/><circle cx="290" cy="140" r="5"/><circle cx="340" cy="140" r="5"/><circle cx="390" cy="140" r="5"/><circle cx="440" cy="140" r="5"/><circle cx="490" cy="140" r="5"/>
+        <circle cx="40" cy="190" r="5"/><circle cx="90" cy="190" r="5"/><circle cx="140" cy="190" r="5"/><circle cx="190" cy="190" r="5"/><circle cx="240" cy="190" r="5"/><circle cx="290" cy="190" r="5"/><circle cx="340" cy="190" r="5"/><circle cx="390" cy="190" r="5"/><circle cx="440" cy="190" r="5"/><circle cx="490" cy="190" r="5"/>
+        <circle cx="40" cy="240" r="5"/><circle cx="90" cy="240" r="5"/><circle cx="140" cy="240" r="5"/><circle cx="190" cy="240" r="5"/><circle cx="240" cy="240" r="5"/><circle cx="290" cy="240" r="5"/><circle cx="340" cy="240" r="5"/><circle cx="390" cy="240" r="5"/><circle cx="440" cy="240" r="5"/><circle cx="490" cy="240" r="5"/>
+        <circle cx="40" cy="290" r="5"/><circle cx="90" cy="290" r="5"/><circle cx="140" cy="290" r="5"/><circle cx="190" cy="290" r="5"/><circle cx="240" cy="290" r="5"/><circle cx="290" cy="290" r="5"/><circle cx="340" cy="290" r="5"/><circle cx="390" cy="290" r="5"/><circle cx="440" cy="290" r="5"/><circle cx="490" cy="290" r="5"/>
+        <circle cx="40" cy="340" r="5"/><circle cx="90" cy="340" r="5"/><circle cx="140" cy="340" r="5"/><circle cx="190" cy="340" r="5"/><circle cx="240" cy="340" r="5"/><circle cx="290" cy="340" r="5"/><circle cx="340" cy="340" r="5"/><circle cx="390" cy="340" r="5"/><circle cx="440" cy="340" r="5"/><circle cx="490" cy="340" r="5"/>
+      </g>
+      <rect x="78" y="70" width="18" height="150" fill="#c5d0d3"/>
+      <path d="M60 70h54v22H60z" fill="#a33b24"/>
+      <rect x="168" y="118" width="150" height="18" fill="#d6b23a"/>
+      <circle cx="196" cy="127" r="5" fill="#243e46"/>
+      <rect x="300" y="86" width="160" height="230" fill="#f0e2c4"/>
+      <path d="M320 130h120M320 158h96M320 186h110" stroke="#241c14" stroke-width="6"/>
+      <text x="320" y="112" fill="#241c14" font-family="Zilla Slab,serif" font-size="20">Job ticket</text>
+      <text x="320" y="250" fill="#a33b24" font-family="Atkinson Hyperlegible,sans-serif" font-size="16">865-250-9272</text>
+    </svg>
+  </figure>
+</section>
+
 <main id="main">
-  <section class="block" aria-labelledby="svc-h">
+  <section class="band" aria-labelledby="svc">
     <div class="panel">
-      <h2 id="svc-h">Services</h2>
+      <h2 id="svc">Services</h2>
       <p>Public listings confirm handyman services. One directory also files the business under general contractor. A fuller list needs the owner.</p>
       <ul class="known">
         <li>Handyman services</li>
@@ -162,15 +166,61 @@ footer a{color:var(--ticket)}
     </div>
   </section>
 
-  <section class="reach" id="quote" aria-labelledby="call-h">
+  <section class="band" aria-labelledby="area-h">
+    <div class="panel area-card">
+      <div>
+        <h2 id="area-h">Knoxville 37912</h2>
+        <p>The public listing places the business in Knoxville, TN 37912. This preview leaves the street address off.</p>
+      </div>
+      <div class="zip">
+        <strong>37912</strong>
+        <p>Knoxville, Tennessee</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="call-h">
     <div class="panel">
-      <h2 id="call-h">Call Singletary’s</h2>
-      <p>Phone: <a class="phone-lg" href="tel:+18652509272">(865) 250-9272</a></p>
+      <h2 id="call-h">Reach them by phone</h2>
+      <p>Call (865) 250-9272, or open their Facebook page.</p>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="how">
+    <h2 id="how">How to ask about a job</h2>
+    <div class="steps">
+      <article class="step"><b>Call the number</b><p>(865) 250-9272 is the public phone on the listing.</p></article>
+      <article class="step"><b>Describe the repair</b><p>Say what needs work. The owner can tell you if they take that job.</p></article>
+      <article class="step"><b>Or use Facebook</b><p>Their public page is <a href="https://www.facebook.com/singletaryshandymanservices/">facebook.com/singletaryshandymanservices</a>.</p></article>
+    </div>
+  </section>
+
+  <section class="band" id="note" aria-labelledby="build">
+    <div class="panel">
+      <h2 id="build">Write a job note</h2>
+      <p>Type the repair or project in your own words. The note is for your call. It does not book the work, and it does not invent a service list.</p>
+      <form class="builder" id="job" style="margin-top:1rem">
+        <label for="what">What needs doing</label>
+        <textarea id="what" name="what" placeholder="Describe the repair or project…"></textarea>
+        <label for="where">Where in Knoxville, if you want to say</label>
+        <input id="where" name="where" type="text" placeholder="Neighborhood or ZIP…" autocomplete="off">
+        <p class="note" id="out" aria-live="polite">Write the job to draft a note you can read on the call.</p>
+        <div class="actions">
+          <a class="btn btn-call" href="tel:+18652509272">Call with this note</a>
+          <button class="btn btn-line" type="button" id="copy">Copy the note</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="end">
+    <div class="panel">
+      <h2 id="end">Call Singletary’s</h2>
+      <p>Phone: <a href="tel:+18652509272">(865) 250-9272</a></p>
       <p>Facebook: <a href="https://www.facebook.com/singletaryshandymanservices/">facebook.com/singletaryshandymanservices</a></p>
-      <p>Call or use Facebook to get in touch.</p>
       <div class="actions">
-        <a class="btn btn-call phone-lg" href="tel:+18652509272">Call (865) 250-9272</a>
-        <a class="btn btn-line" href="https://www.facebook.com/singletaryshandymanservices/" style="color:var(--ticket);box-shadow:inset 0 0 0 2px #f0e2c488">Open Facebook</a>
+        <a class="btn btn-call" href="tel:+18652509272">Call (865) 250-9272</a>
+        <a class="btn btn-line" href="https://www.facebook.com/singletaryshandymanservices/" style="color:var(--ticket);box-shadow:inset 0 0 0 2px #f0e2c4">Open Facebook</a>
       </div>
     </div>
   </section>
@@ -180,17 +230,22 @@ footer a{color:var(--ticket)}
   <p>Free preview concept created by BuildBright Studio for Singletary’s Handyman Services. This is not their official website. The phone number and Facebook page come from public listings.</p>
 </footer>
 
-<div class="dock" hidden>
-  <a class="btn btn-call phone-lg" href="tel:+18652509272">Call now</a>
-  <a class="btn btn-line" href="#quote">Ask about a job</a>
+<div class="dock">
+  <a class="btn btn-call" href="tel:+18652509272">Call now</a>
+  <a class="btn btn-line" href="#note">Job note</a>
 </div>
 <script>
-(() => {
-  const dock = document.querySelector(".dock");
-  const cta = document.querySelector(".ticket .btn-call");
-  if (!dock || !cta || !("IntersectionObserver" in window)) { dock.hidden = false; return; }
-  new IntersectionObserver(([entry]) => { dock.hidden = entry.isIntersecting; }, {threshold: 0.35}).observe(cta);
-})();
+const what=document.getElementById("what"),where=document.getElementById("where"),out=document.getElementById("out");
+function draft(){
+  const job=what.value.trim(),loc=where.value.trim();
+  if(!job){out.textContent="Write the job to draft a note you can read on the call.";return}
+  const lines=["Hi, I am calling Singletary’s Handyman Services.","Job: "+job];
+  if(loc) lines.push("Place: "+loc);
+  out.textContent=lines.join("\n");
+}
+what.addEventListener("input",draft);where.addEventListener("input",draft);
+document.getElementById("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(out.textContent)}catch(e){}});
+document.getElementById("job").addEventListener("submit",e=>e.preventDefault());
 </script>
 </body>
 </html>
