@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Payne Mowing &amp; Landscape, Powell TN</title>
+<meta name="description" content="Payne Mowing &amp; Landscape cuts lawns and tends yards from Powell. Call or text (865) 227-3921 for a free estimate.">
+<meta name="theme-color" content="#1a3d2a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%231a3d2a'/><path d='M2 12h12v2H2z' fill='%23c6d96a'/><path d='M3 11c2-5 4-7 5-7s3 2 5 7' fill='none' stroke='%23e7f0c8' stroke-width='1.4'/></svg>">
+<link rel="preload" href="fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Literata;font-style:normal;font-weight:500 700;font-display:swap;src:url("fonts/literata-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Literata;font-style:normal;font-weight:500 700;font-display:swap;src:url("fonts/literata-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:400 600;font-display:swap;src:url("fonts/source-sans-3-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:400 600;font-display:swap;src:url("fonts/source-sans-3-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+:root{
+  --hedge:#163024;
+  --stripe:#1f4a32;
+  --stripe-b:#275c3d;
+  --leaf:#c6d96a;
+  --mist:#e4eed8;
+  --paper:#f3f7ea;
+  --soil:#2a2118;
+  --ink:#142018;
+  --tap:2.75rem;
+  --gutter:clamp(1.1rem,4.5vw,3.5rem);
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-bottom:6.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.55 "Source Sans 3","Segoe UI",sans-serif;touch-action:manipulation}
+img,svg{display:block;max-width:100%}
+h1,h2,h3,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+::selection{background:var(--leaf);color:var(--hedge)}
+
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--leaf);color:var(--hedge);padding:.5rem 1rem;z-index:40;font-weight:600;text-decoration:none}
+.skip:focus{top:1rem}
+
+.ribbon{background:var(--hedge);color:var(--mist);font-size:.9rem;padding:.55rem var(--gutter);text-align:center}
+.ribbon a{color:var(--leaf);text-underline-offset:.2em}
+
+.hero{
+  background:
+    repeating-linear-gradient(90deg,var(--stripe) 0 4.6rem,var(--stripe-b) 4.6rem 9.2rem);
+  color:var(--mist);
+  padding:1.6rem var(--gutter) 2.2rem;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  gap:1.15rem;
+}
+.brand{font:500 clamp(1rem,2vw,1.15rem)/1.2 "Source Sans 3",sans-serif;letter-spacing:.01em;color:var(--leaf)}
+h1{font:700 clamp(2.5rem,8.4vw,5.4rem)/.95 Literata,Georgia,serif;letter-spacing:-.03em;max-width:12ch;text-wrap:balance}
+.lede{max-width:34rem;font-size:clamp(1.1rem,2.2vw,1.35rem);line-height:1.45;color:#eef6df}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.4rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:.85rem 1.25rem;text-decoration:none;font-weight:600;border:0;cursor:pointer}
+.btn-call{background:var(--leaf);color:var(--hedge);font-size:1.2rem}
+.btn-call:hover{background:#d7e88a}
+.btn-ghost{background:transparent;color:var(--mist);box-shadow:inset 0 0 0 2px #e4eed888}
+.btn-ghost:hover{background:#ffffff14}
+.phone-lg{font-variant-numeric:tabular-nums;letter-spacing:.01em}
+
+.yard{padding:3.2rem var(--gutter) 2.4rem;display:grid;gap:2.4rem}
+h2{font:700 clamp(1.8rem,3.4vw,2.6rem)/1.1 Literata,Georgia,serif;letter-spacing:-.02em;margin-bottom:1rem;text-wrap:balance}
+.walk{display:grid;gap:0;border-top:2px solid var(--hedge)}
+.walk li{display:grid;grid-template-columns:minmax(0,1fr);gap:.2rem;padding:1rem 0;border-bottom:1px solid #16302433}
+.walk strong{font:600 1.2rem/1.25 "Source Sans 3",sans-serif}
+.walk span{color:#2d4336;max-width:42rem}
+
+.lot{display:grid;gap:1.5rem;background:var(--hedge);color:var(--mist);padding:2.4rem var(--gutter)}
+.lot h2{color:var(--leaf)}
+.towns{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;font:500 1.35rem/1.2 Literata,Georgia,serif}
+.note{max-width:38rem;color:#d5e4c8}
+
+.reach{padding:3rem var(--gutter) 6.5rem;display:grid;gap:1.2rem}
+.reach a.mail{font-weight:600;text-underline-offset:.22em}
+.pair{display:flex;flex-wrap:wrap;gap:.75rem}
+
+footer{padding:1.4rem var(--gutter) 2rem;border-top:1px solid #16302433;font-size:.95rem;color:#314338}
+footer p+p{margin-top:.55rem}
+
+.dock{display:none}
+.dock[hidden]{display:none!important}
+.dock .btn-call{background:var(--leaf);color:var(--hedge)}
+.dock .btn-ghost{color:var(--mist);box-shadow:inset 0 0 0 2px #e4eed8;background:transparent}
+
+@media(min-width:800px){
+  .hero{padding-top:3.2rem;padding-bottom:3.4rem;min-height:min(78vh,40rem)}
+  .yard{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3.5rem;align-items:start;padding-top:4.2rem}
+  .lot{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:end}
+  .reach{padding-bottom:3.2rem;grid-template-columns:minmax(0,6fr) minmax(0,6fr);align-items:end}
+}
+
+@media(max-width:799px){
+  body{padding-bottom:7.2rem}
+  .hero{padding-top:1.3rem;padding-bottom:1.6rem}
+  .dock{
+    display:flex;gap:.6rem;position:fixed;left:0;right:0;bottom:0;z-index:30;
+    padding:.7rem .8rem calc(.7rem + env(safe-area-inset-bottom));
+    background:var(--hedge);box-shadow:0 -12px 28px -18px #000a;
+  }
+  .dock .btn{flex:1;font-size:1.05rem}
+  .dock .btn-ghost{color:var(--mist);box-shadow:inset 0 0 0 2px #e4eed888}
+}
+
+@media(prefers-reduced-motion:no-preference){
+  .hero h1,.hero .lede,.hero .actions{animation:rise .8s var(--ease) both}
+  .hero .lede{animation-delay:.08s}
+  .hero .actions{animation-delay:.16s}
+  @keyframes rise{from{opacity:0;transform:translateY(1.1rem)}to{opacity:1;transform:none}}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="ribbon">Free preview concept by BuildBright Studio for Payne Mowing. This page is not their official site.</p>
+
+<header class="hero" id="top">
+  <p class="brand">Payne Mowing &amp; Landscape, Powell, TN</p>
+  <h1>Lawn and yard work from a Powell crew.</h1>
+  <p class="lede">Travis Payne runs a husband and wife team. They mow, trim, and clean up yards, and they give free estimates.</p>
+  <div class="actions">
+    <a class="btn btn-call phone-lg" href="tel:+18652273921">Call (865) 227-3921</a>
+    <a class="btn btn-ghost" href="sms:+18652273921">Text for a free estimate</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="yard" aria-labelledby="svc-h">
+    <div>
+      <h2 id="svc-h">Services</h2>
+      <p>Call or text if you want a free estimate for any of this work.</p>
+    </div>
+    <ul class="walk">
+      <li><strong>Lawn mowing</strong></li>
+      <li><strong>Weed eating and edging</strong></li>
+      <li><strong>Blowing and cleanup</strong></li>
+      <li><strong>Yard cleanups</strong></li>
+      <li><strong>Bush and hedge trimming</strong></li>
+      <li><strong>Small tree trimming</strong></li>
+      <li><strong>Mulch installation</strong></li>
+      <li><strong>General landscaping</strong></li>
+      <li><strong>Seasonal property maintenance</strong></li>
+    </ul>
+  </section>
+
+  <section class="lot" aria-labelledby="area-h">
+    <h2 id="area-h">Where they work</h2>
+    <div>
+      <p class="towns"><span>Powell</span><span>Knoxville</span><span>Clinton</span></p>
+      <p class="note" style="margin-top:1rem">They work from Powell and serve Knoxville, Clinton, and some Oak Ridge.</p>
+    </div>
+  </section>
+
+  <section class="reach" aria-labelledby="call-h">
+    <div>
+      <h2 id="call-h">Call or text for a free estimate</h2>
+      <p>Phone and text: <a class="phone-lg" href="tel:+18652273921">(865) 227-3921</a></p>
+      <p>Email: <a class="mail" href="mailto:Paynemowing@gmail.com">Paynemowing@gmail.com</a></p>
+    </div>
+    <div class="pair">
+      <a class="btn btn-call phone-lg" href="tel:+18652273921">Call (865) 227-3921</a>
+      <a class="btn btn-ghost" href="mailto:Paynemowing@gmail.com?subject=Free%20estimate" style="color:var(--hedge);box-shadow:inset 0 0 0 2px var(--hedge)">Email Payne Mowing</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Free preview concept created by BuildBright Studio for Payne Mowing &amp; Landscape. This is not their official website. Details on this page come from their public Nextdoor and Facebook pages.</p>
+  <p><a href="https://nextdoor.com/pages/payne-mowing-and-landscape-powell-tn/">Nextdoor</a>, <a href="https://www.facebook.com/people/Payne-Mowing/61558666960648/">Facebook</a></p>
+</footer>
+
+<div class="dock" hidden>
+  <a class="btn btn-call phone-lg" href="tel:+18652273921">Call now</a>
+  <a class="btn btn-ghost" href="sms:+18652273921">Free estimate</a>
+</div>
+<script>
+(() => {
+  const dock = document.querySelector(".dock");
+  const cta = document.querySelector(".hero .btn-call");
+  if (!dock || !cta || !("IntersectionObserver" in window)) { dock.hidden = false; return; }
+  new IntersectionObserver(([entry]) => { dock.hidden = entry.isIntersecting; }, {threshold: 0.35}).observe(cta);
+})();
+</script>
+</body>
+</html>
